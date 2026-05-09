@@ -9,13 +9,14 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 
 ## 📋 Project Summary
 * **Selected Scenario:**  Booking Assistant
-* **Mission:** To solve for uses a manual booking process through phone calls and messages, which causes missed customer inquiries, slow responses, and double bookings for [Target SME] using automated Telegram workflows.
+* **Mission:** To solve manual room booking problems for eco-resorts by using an automated Telegram bot system that reduces missed inquiries, improves response time, and prevents double bookings.
 * **Tech Stack:** Node.Js + Firebase + Render
 
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
-| Him Lihour | Project Manager | Planning, Wiki, and Issues |
-| Eang Panha | Lead Developer | Bot Logic and API Integration |
-| Morn Doek| QA / Tester | Bug Hunting and User Feedback |
-| Him Lihour | Project Manager | Planning, Wiki, and Issues |
-| Him Lihour | Project Manager | Planning, Wiki, and Issues |
+| Him Lihour | Backend Developer |Develop Node.Js backend and Firebase database integration |
+| Eang Panha | Telegram Bot Developer| Create bot commands and booking system logic |
+| Morn Doek  | Database Administrator | Design and manage MySQL database tables |
+| Sreng Sophea  | System Analyst | Analyze booking problems and design solutions |
+| Vong Sokpheak | Full Stack Developer | Develop bot features, database, and system integration |
+| Veasna Reaksa | Testing | Check bug fix and Update |
