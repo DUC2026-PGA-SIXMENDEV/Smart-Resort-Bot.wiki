@@ -2,7 +2,7 @@
 
 ### 🔗 Project Navigation
 * **Live Bot:** [t.me/Smart_Resort_bot]
-* **Project Management:** [Link to GitHub Project Board]
+* **Project Management:** [(https://github.com/orgs/DUC2026-PGA-SIXMENDEV/projects/4)]
 * **Full Documentation:** [Link to GitHub Wiki]
 
 ### 🛠 Technical Summary
