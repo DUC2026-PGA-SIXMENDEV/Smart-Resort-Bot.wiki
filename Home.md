@@ -5,16 +5,17 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 ## 🚀 Quick Links
 * **Live Bot:** t.me/Smart_Resort_bot
 * **Project Board:** https://github.com/orgs/DUC2026-PGA-SIXMENDEV/projects/4
-* **Team Organization:** [Link to GitHub Org]
+* **Team Organization:** https://github.com/DUC2026-PGA-SIXMENDEV
 
 ## 📋 Project Summary
-* **Selected Scenario:** [Insert Scenario Name, e.g., Bakong-Integrated Micro-Vendor]
-* **Mission:** To solve [Main Problem] for [Target SME] using automated Telegram workflows.
-* **Tech Stack:** [Language] + [Database] + [Hosting Provider]
+* **Selected Scenario:**  Booking Assistant
+* **Mission:** To solve for uses a manual booking process through phone calls and messages, which causes missed customer inquiries, slow responses, and double bookings for [Target SME] using automated Telegram workflows.
+* **Tech Stack:** Node.Js + Firebase + Render
 
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
-| :--- | :--- | :--- |
-| Student A | Project Manager | Planning, Wiki, and Issues |
-| Student B | Lead Developer | Bot Logic and API Integration |
-| Student C | QA / Tester | Bug Hunting and User Feedback |
+| Him Lihour | Project Manager | Planning, Wiki, and Issues |
+| Eang Panha | Lead Developer | Bot Logic and API Integration |
+| Morn Doek| QA / Tester | Bug Hunting and User Feedback |
+| Him Lihour | Project Manager | Planning, Wiki, and Issues |
+| Him Lihour | Project Manager | Planning, Wiki, and Issues |
