@@ -1,20 +1,23 @@
 # Meeting Minutes Log
 
-## Week 5: [May 09 2026] 
-* **Attending:** [Eang Phanha], [Him Lihour], [Sreng Sophea] , [Morn Doek] , [Vong Sokpheak] , [Veasna Reaksa]
-* **Status:** Phase 2 Audit
-* **Decisions Made:**
-    1. Selected the **Booking Assistant** mockup.
-    2. Reset the repository to remove leaked API keys.
-    3. Finalized Node.js as the backend language.
-* **Action Items:**
-    * [Veasna Reaksa] to update kanban status
-    * [Eang Phanha] & [Him Lihour] to finish the wiki_page_home
-    * [Sreng Sophea] to finish the wiki_page_meeting_minutes
-    * [Vong Sokpheak] to finish the wiki_page_project_charter
-    * [Morn Doek]to finish the wiki_page_stakeholder_analysis
-    
-
-
+## Week 5: May 09, 2026
 ---
-*(Add new entries at the top of this page every week)*
+
+### 👥 Attendance
+* **Present:** Eang Phanha, Him Lihour, Sreng Sophea, Morn Doek, Vong Sokpheak, Veasna Reaksa
+* **Status:** Phase 2 Audit
+
+### 🎯 Decisions Made
+1. **Design:** Selected the **Booking Assistant** mockup for the final UI.
+2. **Security:** Reset the repository to remove leaked API keys.
+3. **Tech Stack:** Confirmed **Node.js** as the primary backend language.
+
+### ✅ Action Items
+| Owner | Task |
+| :--- | :--- |
+| **Veasna Reaksa** | Update Kanban status |
+| **Eang Phanha** | Finish `wiki_page_home` |
+| **Him Lihour** | Finish `wiki_page_home` |
+| **Sreng Sophea** | Finish `wiki_page_meeting_minutes` |
+| **Vong Sokpheak** | Finish `wiki_page_project_charter` |
+| **Morn Doek** | Finish `wiki_page_stakeholder_analysis` |
