@@ -1,4 +1,4 @@
-# Stakeholder Analysis
+
 
 | Stakeholder      | Power (H/L) | Interest (H/L) | Role/Engagement |
 |------------------|--------------|----------------|-----------------|
