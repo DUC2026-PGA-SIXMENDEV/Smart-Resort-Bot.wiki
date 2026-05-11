@@ -15,7 +15,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
-| Him Lihour | Backend Developer | Develop Node.js backend and Firebase database integration |
+| Him Lihour | Backend Developer | Develop backend  |
 | Eang Panha | Telegram Bot Developer | Create bot commands and booking system logic |
 | Morn Doek | Database Administrator | Design and manage Firebase database tables |
 | Sreng Sophea | System Analyst | Analyze booking problems and design solutions |
