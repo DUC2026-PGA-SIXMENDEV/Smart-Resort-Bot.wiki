@@ -15,9 +15,9 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 ## 👥 The Team
 | Name | Role | Primary Responsibility |
 | :--- | :--- | :--- |
-| Him Lihour | Project Manager | Design bot feature. Prepare Project bot for solve problem user booking  |
+| Him Lihour | Dev | Design bot feature. Prepare Project bot for solve problem user booking  |
 | Eang Panha | Prepare Document | Summary all information about project |
 | Morn Doek | Prepare Document | Summary all information about project |
-| Sreng Sophea | Project Manager | Design bot feature .Prepare Project bot for solve problem user booking |
-| Vong Sokpheak | Hosting Developer | Deploy Project |
+| Sreng Sophea | Dev | Design bot feature .Prepare Project bot for solve problem user booking |
+| Vong Sokpheak | Testing / Hosting | Deploy Project |
 | Veasna Reaksa | Testing / Manage Team | Check bug fixes and updates, Update status about task in git hub and give information for project solution |
