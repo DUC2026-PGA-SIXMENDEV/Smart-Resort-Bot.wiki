@@ -17,7 +17,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 | :--- | :--- | :--- |
 | Him Lihour | Backend Developer | Develop backend  |
 | Eang Panha | Telegram Bot Developer | Create bot commands and booking system logic |
-| Morn Doek | Database Administrator | Design and manage Firebase database tables |
+| Morn Doek | Database Administrator | Design and manage google sheets database tables |
 | Sreng Sophea | System Analyst | Analyze booking problems and design solutions |
 | Vong Sokpheak | Full Stack Developer | Develop bot features, database, and system integration |
 | Veasna Reaksa | Testing | Check bug fixes and updates |
