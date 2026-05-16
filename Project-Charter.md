@@ -15,9 +15,9 @@ The Smart Resort currently manages room bookings manually through phone calls an
 *   **Specific:** The bot will enable customers to view room info, check availability, make bookings, and receive automated FAQ responses.
 *   **Measurable:** 
     *   Support at least **10 concurrent users**.
-    *   Successful **Firebase** data persistence.
+    *   Successful **Google Sheets** data persistence.
     *   Response time under **3 seconds**.
-*   **Achievable:** Development is feasible within **7 weeks** using Node.js, Firebase, and the Telegram Bot API.
+*   **Achievable:** Development is feasible within **7 weeks** using Python, Google Sheets, and the Telegram Bot API.
 *   **Relevant:** Directly solves booking management issues by automating customer interactions.
 *   **Time-bound:** The system will be fully completed and tested by **Week 12**.
 
@@ -46,7 +46,7 @@ The Smart Resort currently manages room bookings manually through phone calls an
 | :--- | :--- |
 | **Budget** | Under $5,000 |
 | **Platform** | Telegram Bot API |
-| **Backend** | Node.js |
-| **Database** | Firebase (Real-time/Firestore) |
-| **Hosting** | Low-cost cloud hosting |
+| **Backend** | Python |
+| **Database** | Google Sheets |
+| **Hosting** | Low-cost Render hosting |
 | **Data Integrity** | Persistent session and booking storage |
