@@ -17,7 +17,7 @@ Welcome to the official project documentation for our Telegram Bot solution. Thi
 | :--- | :--- | :--- |
 | Him Lihour | Dev | Design bot feature. Prepare Project bot for solve problem user booking  |
 | Eang Panha | Prepare Document | Summary all information about project |
-| Morn Doek | Prepare Document | Summary all information about project |
+| Morn Doek | Testing | Summary all information about project |
 | Sreng Sophea | Dev | Design bot feature .Prepare Project bot for solve problem user booking |
 | Vong Sokpheak | Testing / Hosting | Deploy Project |
 | Veasna Reaksa | Testing / Manage Team | Check bug fixes and updates, Update status about task in git hub and give information for project solution |
