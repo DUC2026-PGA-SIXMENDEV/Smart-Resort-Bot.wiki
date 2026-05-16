@@ -15,7 +15,7 @@
 ### ✅ Action Items
 | Owner | Task |
 | :--- | :--- |
-| **Veasna Reaksa** | Update Kanban status |
+| **Veasna Reaksa** | Update Kanban status and testing bot|
 | **Eang Phanha** | Prepare Document and Database |
 | **Morn Doek** | Prepare Document and Database|
 | **Him Lihour** | Project Manager |
