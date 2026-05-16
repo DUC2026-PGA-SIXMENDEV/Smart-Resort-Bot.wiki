@@ -7,7 +7,7 @@
 | Instructor       | High         | Low            | Reviews technical quality, documentation, and GitHub workflow. |
 | Telegram API     | High         | Low            | External platform dependency for bot communication and automation. |
 | Development Team | High         | High           | Designs, develops, tests, and maintains the booking system. |
-| Firebase         | High         | Low            | Cloud database service for storing booking and user session data. |
+| Google Sheets    | High         | Low            | Cloud database service for storing booking and user session data. |
 
 ## Management Strategy
 
@@ -18,4 +18,4 @@
 | Instructor       | Maintain clean Git history, proper documentation, and regular commits. |
 | Telegram API     | Monitor API limits and ensure stable bot integration. |
 | Development Team | Use task assignments, issue tracking, and weekly collaboration meetings. |
-| Firebase         | Implement secure database rules and backup booking data regularly. |
+| Google Sheet        | Implement secure database rules and backup booking data regularly. |
