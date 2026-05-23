@@ -1,6 +1,7 @@
 # Meeting Minutes Log
 
-## Week 6: May 16, 2026
+
+## Week 7: May 23, 2026
 ---
 
 ### 👥 Attendance
@@ -15,12 +16,12 @@
 ### ✅ Action Items
 | Owner | Task |
 | :--- | :--- |
-| **Veasna Reaksa** | Update Kanban status and testing bot|
-| **Eang Phanha** | Prepare Document and Database |
-| **Morn Doek** | Prepare Document and Database|
-| **Him Lihour** | Project Manager |
-| **Sreng Sophea** | Project Manager |
-| **Vong Sokpheak** | Hosting |
+| **Veasna Reaksa** | Create wiki about user story|
+| **Eang Phanha** | Prepare script |
+| **Morn Doek** | Client|
+| **Him Lihour** | Dev |
+| **Sreng Sophea** | Dev|
+| **Vong Sokpheak** | Client |
 
 
 ## Week 5: May 09, 2026
