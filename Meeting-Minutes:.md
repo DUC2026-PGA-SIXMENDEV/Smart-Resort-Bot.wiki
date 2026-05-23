@@ -21,7 +21,7 @@
 | **Morn Doek** | Prepare User story|
 | **Him Lihour** | Prepare User story map |
 | **Sreng Sophea** | Dev|
-| **Vong Sokpheak** | |
+| **Vong Sokpheak** | Prepare Hosting Project |
 
 
 ## Week 5: May 09, 2026
