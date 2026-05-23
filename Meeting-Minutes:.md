@@ -16,12 +16,12 @@
 ### ✅ Action Items
 | Owner | Task |
 | :--- | :--- |
-| **Veasna Reaksa** | Create wiki about user story|
+| **Veasna Reaksa** | Create wiki about user story & user story map and client|
 | **Eang Phanha** | Prepare script |
-| **Morn Doek** | Client|
-| **Him Lihour** | Dev |
+| **Morn Doek** | Prepare User story|
+| **Him Lihour** | Prepare User story map |
 | **Sreng Sophea** | Dev|
-| **Vong Sokpheak** | Client |
+| **Vong Sokpheak** | |
 
 
 ## Week 5: May 09, 2026
