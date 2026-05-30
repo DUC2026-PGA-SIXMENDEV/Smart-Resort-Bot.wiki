@@ -1,13 +1,7 @@
----
-
-### Copy and paste this exact block:
-
-```mermaid
 erDiagram
-
-    USERS --o{ BOOKINGS : makes
-    ROOMS --o{ BOOKINGS : contains
-    USERS ||--o{ ADMIN_NOTIFICATIONS : receives
+    USERS ||--o{ BOOKINGS : "makes"
+    ROOMS ||--o{ BOOKINGS : "contains"
+    USERS ||--o{ ADMIN_NOTIFICATIONS : "receives"
 
     USERS {
         int user_id PK
