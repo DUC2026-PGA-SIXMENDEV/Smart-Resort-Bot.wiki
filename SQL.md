@@ -1,3 +1,8 @@
+---
+
+### Copy and paste this exact block:
+
+```mermaid
 erDiagram
 
     USERS --o{ BOOKINGS : makes
