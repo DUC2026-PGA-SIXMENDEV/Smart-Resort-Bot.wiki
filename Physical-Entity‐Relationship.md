@@ -1,39 +1,54 @@
-erDiagram
++----------------------+
+|        USERS         |
++----------------------+
+| PK user_id           |
+| username             |
+| first_name           |
+| last_name            |
+| email                |
+| phone                |
+| created_at           |
++----------------------+
+          |
+          | 1 : M
+          |
+          v
++----------------------+
+|      BOOKINGS        |
++----------------------+
+| PK booking_id        |
+| FK user_id           |
+| FK room_id           |
+| check_in             |
+| check_out            |
+| booking_date         |
++----------------------+
+          ^
+          |
+          | M : 1
+          |
++----------------------+
+|        ROOMS         |
++----------------------+
+| PK room_id           |
+| room_type            |
+| price                |
+| status               |
++----------------------+
 
-    USERS ||--o{ BOOKINGS : makes
-    ROOMS ||--o{ BOOKINGS : contains
-    USERS ||--o{ ADMIN_NOTIFICATIONS : receives
-
-    USERS {
-        int user_id PK
-        string username
-        string first_name
-        string last_name
-        string email
-        string phone
-        datetime created_at
-    }
-
-    BOOKINGS {
-        int booking_id PK
-        int user_id FK
-        int room_id FK
-        date check_in
-        date check_out
-        datetime booking_date
-    }
-
-    ROOMS {
-        int room_id PK
-        string room_type
-        decimal price
-        string status
-    }
-
-    ADMIN_NOTIFICATIONS {
-        int notification_id PK
-        int user_id FK
-        string message
-        boolean is_read
-        datetime created_at
-    }
++----------------------+
+| ADMIN_NOTIFICATIONS  |
++----------------------+
+| PK notification_id   |
+| FK user_id           |
+| message              |
+| is_read              |
+| created_at           |
++----------------------+
+          ^
+          |
+          | M : 1
+          |
++----------------------+
+|        USERS         |
++----------------------+
