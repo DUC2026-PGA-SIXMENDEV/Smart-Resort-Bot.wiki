@@ -1,37 +1,39 @@
-USERS --o{ BOOKINGS : makes
-ROOMS --o{ BOOKINGS : contains
-USERS ||--o{ ADMIN_NOTIFICATIONS : receives
+erDiagram
 
-USERS {
-    int user_id PK
-    string username
-    string first_name
-    string last_name
-    string email
-    string phone
-    datetime created_at
-}
+    USERS --o{ BOOKINGS : makes
+    ROOMS --o{ BOOKINGS : contains
+    USERS ||--o{ ADMIN_NOTIFICATIONS : receives
 
-BOOKINGS {
-    int booking_id PK
-    int user_id FK
-    int room_id FK
-    date check_in
-    date check_out
-    datetime booking_date
-}
+    USERS {
+        int user_id PK
+        string username
+        string first_name
+        string last_name
+        string email
+        string phone
+        datetime created_at
+    }
 
-ROOMS {
-    int room_id PK
-    string room_type
-    decimal price
-    string status
-}
+    BOOKINGS {
+        int booking_id PK
+        int user_id FK
+        int room_id FK
+        date check_in
+        date check_out
+        datetime booking_date
+    }
 
-ADMIN_NOTIFICATIONS {
-    int notification_id PK
-    int user_id FK
-    string message
-    boolean is_read
-    datetime created_at
-}
+    ROOMS {
+        int room_id PK
+        string room_type
+        decimal price
+        string status
+    }
+
+    ADMIN_NOTIFICATIONS {
+        int notification_id PK
+        int user_id FK
+        string message
+        boolean is_read
+        datetime created_at
+    }
