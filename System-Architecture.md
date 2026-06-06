@@ -42,7 +42,6 @@
         datetime created_at
     }
 ```
-erDiagram
 
 erDiagram
 
