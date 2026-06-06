@@ -3,6 +3,7 @@
 
 ```mermaid
 
+erDiagram
 
     USERS ||--o{ BOOKINGS : makes
     ROOMS ||--o{ BOOKINGS : contains
